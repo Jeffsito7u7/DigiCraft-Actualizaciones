@@ -1,23 +1,22 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
-  "notes": "2.3.1. Dificultad personalizada fuera del Limbo, audio de los eventos, compatibilidad visual con Distant Horizons y nueva tarjeta de CurseForge.",
-  "version": "2.3.1",
+  "revision": 11,
+  "notes": "Nexora 2.3.2. Nuevo costo de resurrección, tres ruletas configurables y ajustes del Eclipse Solar y Herobrine.",
+  "version": "2.3.2",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.3.1.zip",
-  "sha256": "9b7e53eaf7110308aea1b9b9ce088a4042e9d702ed7b9b5efadaf578588288ed",
-  "bytes": 1478662036,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.1/DigiCraft-perfil-2.3.1.zip",
+  "fileName": "DigiCraft-perfil-2.3.2.zip",
+  "sha256": "78b3a2b6997f267b5aaad5030e95ea6bffa6ec0d7b52ee4f541cbdf5ace8e74e",
+  "bytes": 1478670264,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.2/DigiCraft-perfil-2.3.2.zip",
   "profileBrand": "Nexoria",
   "scopedModPatch": {
-    "fileName": "DigiCraft-2.3.1.jar",
-    "sha256": "a71124064bc4138baef2c0a2da5a54946eaf66cc8e9e3bafb4a97c47d1c41723",
-    "bytes": 603253032,
-    "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.1/DigiCraft-2.3.1.jar",
+    "fileName": "DigiCraft-2.3.2.jar",
+    "sha256": "b4e19004ff8b3499e4967ec2e69eb593dcbbb2d182e4c82c5fb1f1bc23a62bba",
+    "bytes": 603261255,
+    "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.2/DigiCraft-2.3.2.jar",
     "fromVersions": {
-      "2.2.5": 8,
-      "2.3.0": 9
+      "2.3.1": 10
     }
   }
 }

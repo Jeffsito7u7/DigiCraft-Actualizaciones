@@ -1,22 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
-  "notes": "Nexora 2.3.2. Nuevo costo de resurrección, tres ruletas configurables y ajustes del Eclipse Solar y Herobrine.",
-  "version": "2.3.2",
+  "revision": 12,
+  "notes": "Nexora 2.4.0. Book of Dragons en español, integración de L4C2 con Kilt y corrección de corazones al reaparecer.",
+  "version": "2.4.0",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.3.2.zip",
-  "sha256": "78b3a2b6997f267b5aaad5030e95ea6bffa6ec0d7b52ee4f541cbdf5ace8e74e",
-  "bytes": 1478670264,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.2/DigiCraft-perfil-2.3.2.zip",
-  "profileBrand": "Nexoria",
-  "scopedModPatch": {
-    "fileName": "DigiCraft-2.3.2.jar",
-    "sha256": "b4e19004ff8b3499e4967ec2e69eb593dcbbb2d182e4c82c5fb1f1bc23a62bba",
-    "bytes": 603261255,
-    "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.3.2/DigiCraft-2.3.2.jar",
-    "fromVersions": {
-      "2.3.1": 10
-    }
-  }
+  "fileName": "DigiCraft-perfil-2.4.0.zip",
+  "sha256": "32c5c260a68011d5115d334c9406943cde585bef6446e6ef5ab50ce3a5c67715",
+  "bytes": 1772042835,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.4.0/DigiCraft-perfil-2.4.0.zip",
+  "profileBrand": "Nexoria"
 }

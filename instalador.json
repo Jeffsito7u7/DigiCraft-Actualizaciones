@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 12,
-  "notes": "Nexora 2.4.0. Book of Dragons en español, integración de L4C2 con Kilt y corrección de corazones al reaparecer.",
+  "revision": 13,
+  "notes": "Nexora 2.4.0. Menú con acceso directo y juego local, Pistolas corregido y perfil de dragones sincronizado.",
   "version": "2.4.0",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
   "fileName": "DigiCraft-perfil-2.4.0.zip",
-  "sha256": "32c5c260a68011d5115d334c9406943cde585bef6446e6ef5ab50ce3a5c67715",
-  "bytes": 1772042835,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.4.0/DigiCraft-perfil-2.4.0.zip",
+  "sha256": "ba6ec719b46babf2842c403638269873a8f6e9ce314a406fb1a81b58812986c2",
+  "bytes": 1484598530,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.4.0-r13/DigiCraft-perfil-2.4.0.zip",
   "profileBrand": "Nexoria"
 }

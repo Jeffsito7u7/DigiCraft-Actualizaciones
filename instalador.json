@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 14,
-  "notes": "Punto Muerto separa el equipo y los efectos del personaje. Se corrige la asignación de teclas.",
+  "revision": 15,
+  "notes": "Se corrige el cierre del cliente al mostrar el cofre Mimic de The Aether con Lootr Fabric. Incluye los arreglos de Punto Muerto y controles de la 2.4.1.",
   "version": "2.4.1",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.4.1.zip",
-  "sha256": "2c5c6709f4c17458759b4276db5ada3cc6b26256572d6529f7a51141f0658464",
-  "bytes": 1475059816,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.4.1/DigiCraft-perfil-2.4.1.zip",
+  "fileName": "DigiCraft-perfil-2.4.1-r15.zip",
+  "sha256": "f4d2fd0af1e72c85c7f00fc9be2719f43ea37d74c200d73b542c3d9c1ae846b4",
+  "bytes": 1475082427,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.4.1/DigiCraft-perfil-2.4.1-r15.zip",
   "profileBrand": "Nexoria"
 }

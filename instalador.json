@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 18,
-  "notes": "El Ilusionista: arena, combate con subtítulos en español y correcciones de prisma, tumbas y regreso desde el Limbo.",
-  "version": "2.5.0",
+  "revision": 20,
+  "notes": "Cuatro jefes, balance del Devorador de Dioses y actualizador dentro del menú de Nexora.",
+  "version": "2.5.1",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.0-r18.zip",
-  "sha256": "ae96cace7ccacbd355f07ab1d1a05f0c8d30d43bd06d9d05c0318e6b1fb4eecd",
-  "bytes": 1492905798,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.0/DigiCraft-perfil-2.5.0-r18.zip",
+  "fileName": "DigiCraft-perfil-2.5.1-r20.zip",
+  "sha256": "70e39b6069679628a6ef9843137234ea94eae5092b3fe6c901f6cad7334f5a41",
+  "bytes": 1526462956,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.1/DigiCraft-perfil-2.5.1-r20.zip",
   "profileBrand": "Nexoria"
 }

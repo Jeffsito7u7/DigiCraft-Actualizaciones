@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 17,
+  "revision": 18,
   "notes": "El Ilusionista: arena, combate con subtítulos en español y correcciones de prisma, tumbas y regreso desde el Limbo.",
   "version": "2.5.0",
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.0-r17.zip",
-  "sha256": "7001674d8a6611946b5d3444703d79cfb72646c3d0dea80078f1c1c11b688632",
-  "bytes": 1492998806,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.0/DigiCraft-perfil-2.5.0-r17.zip",
+  "fileName": "DigiCraft-perfil-2.5.0-r18.zip",
+  "sha256": "ae96cace7ccacbd355f07ab1d1a05f0c8d30d43bd06d9d05c0318e6b1fb4eecd",
+  "bytes": 1492905798,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.0/DigiCraft-perfil-2.5.0-r18.zip",
   "profileBrand": "Nexoria"
 }

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "revision": 22,
+  "notes": "Actualizador de Minecraft con progreso de preparación y aplicación sobre el mismo perfil.",
+  "version": "2.5.2",
+  "minecraft": "1.21.1",
+  "fabric": "0.20.1",
+  "fileName": "DigiCraft-perfil-2.5.2-r22.zip",
+  "sha256": "2d6630f650d5dad2bd7108a01717bffd72343011b440baf48ff5e4407fb63c5d",
+  "bytes": 1558834562,
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.2/DigiCraft-perfil-2.5.2-r22.zip",
+  "profileBrand": "Nexoria"
+}

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 24,
+  "revision": 25,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r24.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r24.zip",
-  "sha256": "ccab12fb514dea1ec31bd562a0a505b4bfc04b221bf61b1835a3fb9406af8dec",
-  "bytes": 1558429936,
-  "notes": "Repara la instalación de DoG para volver a entrar a Nexora desde el mismo perfil.",
+  "fileName": "DigiCraft-perfil-2.5.3-r25.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r25.zip",
+  "sha256": "58086e4a2e0b681281ad262f059c8d73282bc42fdbfd88138eb6f17f0845d53f",
+  "bytes": 1558232626,
+  "notes": "RetroCraft híbrido reconoce juegos locales compatibles y usa el servidor cuando el juego local no está disponible.",
   "profileBrand": "Nexoria"
 }

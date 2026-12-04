@@ -4,10 +4,10 @@
   "revision": 23,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r23.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r23.zip",
-  "sha256": "99d3257aa7eeffda40537a9cee738e1e3867bddf2eaf95984f00c3ca6d3af819",
-  "bytes": 1475953441,
+  "fileName": "DigiCraft-perfil-2.5.3-r23-hotfix.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r23-hotfix.zip",
+  "sha256": "8a19aaf61955e02550018fa5d87f4b9f3277047b55a2a8c6f1b1ea6b3db961a9",
+  "bytes": 1475953212,
   "notes": "Actualizá Nexora desde el mismo perfil. Incluye ajustes de jefes, compatibilidad y novedades de RetroCraft.",
   "profileBrand": "Nexoria"
 }

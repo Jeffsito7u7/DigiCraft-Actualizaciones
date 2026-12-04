@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 25,
+  "revision": 26,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r25.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r25.zip",
-  "sha256": "58086e4a2e0b681281ad262f059c8d73282bc42fdbfd88138eb6f17f0845d53f",
-  "bytes": 1558232626,
-  "notes": "RetroCraft híbrido reconoce juegos locales compatibles y usa el servidor cuando el juego local no está disponible.",
+  "fileName": "DigiCraft-perfil-2.5.3-r26.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r26.zip",
+  "sha256": "2c38bb31ffb461e2a70b2d4bcdeeb6b8f991ca839c0cd50ab628e215f9e08128",
+  "bytes": 1558234116,
+  "notes": "RetroCraft híbrido detecta ROMs y BIOS locales de las consolas compatibles e incorpora MAME 2003-Plus al cliente. Usa la emulación del servidor cuando está disponible y no puede iniciar localmente.",
   "profileBrand": "Nexoria"
 }

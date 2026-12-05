@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "revision": 21,
-  "notes": "Arreglo de congelamientos del Ilusionista con shaders y corrección del shader DigiCraft Complementary.",
-  "version": "2.5.2",
+  "version": "2.5.3",
+  "revision": 26,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.2-r21.zip",
-  "sha256": "439a4c04f0b24c5792eddf5e33ae7a866e1e4e008611516afe0d3e26ac238f73",
-  "bytes": 1526469514,
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.2/DigiCraft-perfil-2.5.2-r21.zip",
+  "fileName": "DigiCraft-perfil-2.5.3-r26.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r26.zip",
+  "sha256": "2c38bb31ffb461e2a70b2d4bcdeeb6b8f991ca839c0cd50ab628e215f9e08128",
+  "bytes": 1558234116,
+  "notes": "RetroCraft híbrido detecta ROMs y BIOS locales de las consolas compatibles e incorpora MAME 2003-Plus al cliente. Usa la emulación del servidor cuando está disponible y no puede iniciar localmente.",
   "profileBrand": "Nexoria"
 }

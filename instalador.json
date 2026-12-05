@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 29,
+  "revision": 30,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r29.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r29.zip",
-  "sha256": "6ed334848865c0b2aadb815844528b1a4cfacd52b53b3e751527c973735cbe4e",
-  "bytes": 1558240705,
-  "notes": "Hotfix 7 de RetroCraft: apuntado con mouse y cursor visible para The House of the Dead 1 y 2 arcade. Clic izquierdo para disparar y derecho para recargar.",
+  "fileName": "DigiCraft-perfil-2.5.3-r30.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r30.zip",
+  "sha256": "d6a2e06d8c8e9ef0cf2d686f53d2c1e0f8e83ee51590c4949d4228c1f4639382",
+  "bytes": 1558243124,
+  "notes": "Hotfix 9 de RetroCraft. Mantiene la partida local al cerrar la pantalla de la máquina, mejora el audio del invitado y ajusta la imagen y la recarga en The House of the Dead 1 y 2.",
   "profileBrand": "Nexoria"
 }

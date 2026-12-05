@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 27,
+  "revision": 28,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r27.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r27.zip",
-  "sha256": "dbe249459eef5ca2d7503533efc4fbd72149fbfe3ee0602848f473bb9c477d3e",
-  "bytes": 1558234710,
-  "notes": "RetroCraft mejora la fluidez del video para el segundo jugador y los espectadores que reciben la imagen en modo híbrido.",
+  "fileName": "DigiCraft-perfil-2.5.3-r28.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r28.zip",
+  "sha256": "74d3e3fd91fb428c5511ffff569c7ce654c82b517734a7176e919d5185d2b935",
+  "bytes": 1558236645,
+  "notes": "RetroCraft prioriza el audio de la máquina que estás usando y silencia las demás. El sonido ambiente y el chat de voz siguen activos.",
   "profileBrand": "Nexoria"
 }

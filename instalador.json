@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 30,
+  "revision": 31,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r30.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r30.zip",
-  "sha256": "d6a2e06d8c8e9ef0cf2d686f53d2c1e0f8e83ee51590c4949d4228c1f4639382",
-  "bytes": 1558243124,
-  "notes": "Hotfix 9 de RetroCraft. Mantiene la partida local al cerrar la pantalla de la máquina, mejora el audio del invitado y ajusta la imagen y la recarga en The House of the Dead 1 y 2.",
+  "fileName": "DigiCraft-perfil-2.5.3-r31.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r31.zip",
+  "sha256": "efc438e6fddd72b0bbec4a09099b5674770995371f4303c928111a1c8409a542",
+  "bytes": 1558243460,
+  "notes": "Hotfix 10 de RetroCraft. Corrige la dirección horizontal de la mira en los muebles arcade de The House of the Dead 1 y 2 y mantiene la mira visible si el mueble todavía no informa la posición de la imagen. Corrige texturas deformadas en The House of the Dead 2 (NAOMI) al activar la interpolación de profundidad nativa de Flycast.",
   "profileBrand": "Nexoria"
 }

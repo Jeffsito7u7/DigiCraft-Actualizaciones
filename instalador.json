@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "version": "2.5.3",
-  "revision": 31,
+  "revision": 32,
   "minecraft": "1.21.1",
   "fabric": "0.20.1",
-  "fileName": "DigiCraft-perfil-2.5.3-r31.zip",
-  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r31.zip",
-  "sha256": "efc438e6fddd72b0bbec4a09099b5674770995371f4303c928111a1c8409a542",
-  "bytes": 1558243460,
-  "notes": "Hotfix 10 de RetroCraft. Corrige la dirección horizontal de la mira en los muebles arcade de The House of the Dead 1 y 2 y mantiene la mira visible si el mueble todavía no informa la posición de la imagen. Corrige texturas deformadas en The House of the Dead 2 (NAOMI) al activar la interpolación de profundidad nativa de Flycast.",
+  "fileName": "DigiCraft-perfil-2.5.3-r32.zip",
+  "url": "https://github.com/Jeffsito7u7/DigiCraft-Actualizaciones/releases/download/V2.5.3/DigiCraft-perfil-2.5.3-r32.zip",
+  "sha256": "e4e207a12af945bf95c3c8406f16983b0bb53b5cd8682f90f12e87a7e6572a78",
+  "bytes": 1501215126,
+  "notes": "Corrige el cierre de Minecraft al abrir un cofre Mimic de The Aether con Lootr en Fabric.",
   "profileBrand": "Nexoria"
 }
